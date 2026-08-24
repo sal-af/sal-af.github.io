@@ -52,7 +52,6 @@ author:
   flickr           : # Username
   foursquare       : # Username
   goodreads        : # Username
-  google_plus      : # Username
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
@@ -65,7 +64,6 @@ author:
   telegram         : # URL
   tumblr           : # Username
   twitter          : # Replace this with your X / Twitter handle
-  vine             : # Username
   weibo            : # Username
   wikipedia        : # Username
   xing             : # Username
@@ -81,7 +79,9 @@ future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
+  provider               : # false (default), "disqus", "discourse", "facebook", "staticman", "custom"
+                           # note: "staticman" requires your own self-hosted Staticman instance;
+                           # the public api.staticman.net service is no longer reliable.
   disqus:
     shortname            :
   discourse:
@@ -135,9 +135,9 @@ social:
 
 # Analytics
 analytics:
-  provider               : false # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               : false # false (default), "google-analytics-4", "custom"
   google:
-    tracking_id          :
+    tracking_id          : # GA4 measurement ID, e.g. "G-XXXXXXXXXX"
 
 
 # Reading Files

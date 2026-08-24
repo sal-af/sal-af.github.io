@@ -23,9 +23,17 @@ See more info at https://academicpages.github.io/
 When you are initially working your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
 
 1. Clone the repository and made updates as detailed above.
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
+1. Install Ruby 3.3. The `github-pages` gem's dependencies (notably `nokogiri`) require Ruby >= 3.0, so the macOS system Ruby (2.6) will *not* work.
+   - **macOS:** `brew install ruby@3.3`. It is keg-only, so add it to your `PATH` in `~/.zprofile`:
+     ```sh
+     export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
+     export PATH="/opt/homebrew/lib/ruby/gems/3.3.0/bin:$PATH"
+     ```
+   - **Debian/Ubuntu:** `sudo apt install ruby-dev ruby-bundler`
 1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+1. Run `bundle exec jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000`; the local server will automatically rebuild and refresh the pages on change.
+
+Rebuilding the JavaScript bundle (`assets/js/main.min.js`) is only necessary if you edit files under `assets/js/`. It needs Node 18+: run `npm install` then `npm run build:js`.
 
 
 # Maintenance 
