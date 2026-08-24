@@ -7,6 +7,7 @@ excerpt: #'In this paper, we study k-sparse commitments in games where one playe
 date: 2025-04-11
 venue: 'Proceedings of the AAAI Conference on Artificial Intelligence'
 paperurl: 'https://doi.org/10.1609/aaai.v39i13.33474'
+arxivurl: 'https://arxiv.org/abs/2412.14337'
 authors:
   - 'Salam Afiouni'
   - 'Jakub Černý'

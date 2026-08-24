@@ -20,7 +20,7 @@ author_profile: true
 {% assign ongoing = site.publications | where: "pub_type", "ongoing" %}
 
 
-<h2>Submitted and Ongoing Work</h2>
+<h2>Submitted Work</h2>
 {% if ongoing.size > 0 %}
 
   <ul>

@@ -63,12 +63,34 @@
           {% endif %}
 
     
-    {% if post.citation and post.paperurl %}
+    <!-- {% if post.citation and post.paperurl %}
       <p>Recommended citation: {{ post.citation }} <a href="{{ post.paperurl }}">{{ post.paperurl }}</a></p>
     {% elsif post.citation %}
       <p>Recommended citation: {{ post.citation }} </p>
     {% elsif post.paperurl %}
       <p class="wordwrap"><a href=" {{ post.paperurl }} ">Paper available here</a></p>
+    {% endif %} -->
+
+    {% if post.citation %}
+      <p>
+        Recommended citation: {{ post.citation }}
+      </p>
+    {% endif %}
+
+    {% if post.paperurl or post.arxivurl %}
+      <p class="wordwrap">
+        {% if post.paperurl %}
+          <a href="{{ post.paperurl }}">Paper available here</a>
+        {% endif %}
+
+        {% if post.paperurl and post.arxivurl %}
+          &nbsp; | &nbsp;
+        {% endif %}
+
+        {% if post.arxivurl %}
+          <a href="{{ post.arxivurl }}">arXiv version</a>
+        {% endif %}
+      </p>
     {% endif %}
 
   </article>
