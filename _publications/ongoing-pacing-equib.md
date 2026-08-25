@@ -1,5 +1,5 @@
 ---
-title: "Pacing Equilibrium in Abstract Mechanisms"
+title: "Pacing Equilibrium for Abstract Mechanisms"
 collection: publications
 pub_type: "ongoing"
 permalink: /publication/ongoing-pacing-equi
