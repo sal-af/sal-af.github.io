@@ -11,20 +11,22 @@ author_profile: true
 
 {% include base_path %}
 
-<!-- {% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %} -->
-
-
 <!-- Add preprints and ongoing work on top -->
 {% assign ongoing = site.publications | where: "pub_type", "ongoing" %}
 
+<!-- List "Under Review" items first, then everything else. Without this the two
+     stages interleave, because all ongoing entries share the same date and so
+     fall back to filename order. -->
+{% assign ongoing_under_review = ongoing | where: "ongoing_stage", "Under Review" | reverse %}
+{% assign ongoing_remaining = ongoing | where_exp: "item", "item.ongoing_stage != 'Under Review'" | reverse %}
+{% assign ongoing_sorted = ongoing_under_review | concat: ongoing_remaining %}
+
 
 <h2>Submitted and Ongoing Work</h2>
-{% if ongoing.size > 0 %}
+{% if ongoing_sorted.size > 0 %}
 
   <ul>
-    {% for post in ongoing reversed %}
+    {% for post in ongoing_sorted %}
       {% include archive-single.html %}
     {% endfor %}
   </ul>
