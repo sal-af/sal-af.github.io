@@ -5,6 +5,7 @@ type: "Graduate course"
 permalink: /teaching/2024-spring-ta
 venue: "Columbia University, IEOR Department"
 date: 2024-02-01
+term: "Spring"
 location: "NY, USA"
 ---
 

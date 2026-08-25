@@ -2,9 +2,10 @@
 title: "Optimization Models and Methods (IEOR 4004)"
 collection: teaching
 type: "Graduate course"
-permalink: /teaching/2025-fall-ta
+permalink: /teaching/2026-spring-ta
 venue: "Columbia University, IEOR Department"
-date: 2025-09-01
+date: 2026-01-20
+term: "Spring"
 location: "NY, USA"
 ---
 
