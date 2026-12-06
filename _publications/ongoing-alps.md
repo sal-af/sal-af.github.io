@@ -1,5 +1,5 @@
 ---
-title: "Smooth Bidding in First-Price Auctions with Predictions"
+title: "The Price of Smoothness in Learning-Augmented First-Price Auctions"
 collection: publications
 pub_type: "ongoing"
 permalink: /publication/ongoing-alps

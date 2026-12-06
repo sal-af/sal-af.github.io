@@ -53,7 +53,13 @@
           {% if post.pub_type == "ongoing" %}
             <p>{{post.ongoing_stage}}</p>
           {% else %}
+          {% if post.venue == nil %}
+          <p>Preprint, {{ post.date | date: "%Y" }}</p>
+          {% elsif post.accepted %}
+          <p>Accepted at <i>{{ post.venue }}</i></p>
+          {% else %}
           <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+          {% endif %}
           {% endif %}
           {% elsif post.date %}
           {% if post.hide_date %}
