@@ -47,7 +47,8 @@ author_profile: true
   {% endif %}
   <h3>{{ year.name }}</h3>
   <ul>
-    {% for post in year.items %}
+    {% assign year_sorted = year.items | sort: "date" | reverse %}
+    {% for post in year_sorted %}
     {% unless post.pub_type == "ongoing" %}
       {% include archive-single.html %}
     {% endunless %}

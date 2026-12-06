@@ -13,7 +13,7 @@
 {% endif %}
 
 <div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="archive__item{% if post.collection == 'publications' %} archive__item--pub{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
@@ -77,17 +77,9 @@
 
     {% if post.paperurl or post.arxivurl %}
       <p class="wordwrap">
-        {% if post.paperurl %}
-          <a href="{{ post.paperurl }}">Conference version</a>
-        {% endif %}
-
-        {% if post.paperurl and post.arxivurl %}
-          &nbsp; | &nbsp;
-        {% endif %}
-
-        {% if post.arxivurl %}
-          <a href="{{ post.arxivurl }}">ArXiv version</a>
-        {% endif %}
+        {%- if post.paperurl -%}<a href="{{ post.paperurl }}">Conference version</a>{%- endif -%}
+        {%- if post.paperurl and post.arxivurl %} | {% endif -%}
+        {%- if post.arxivurl -%}<a href="{{ post.arxivurl }}">ArXiv version</a>{%- endif -%}
       </p>
     {% endif %}
 

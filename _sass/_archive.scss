@@ -48,6 +48,20 @@
   }
 }
 
+/* tighter spacing between title, authors, venue and links in publication entries */
+.archive__item--pub {
+  margin-bottom: 1.5em;
+
+  .archive__item-title {
+    margin-bottom: 0.2em;
+  }
+
+  p {
+    margin-top: 0;
+    margin-bottom: 0.2em;
+  }
+}
+
 .news__item {
   display: grid;
   grid-template-columns: 5rem auto;

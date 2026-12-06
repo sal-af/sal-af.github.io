@@ -4,7 +4,7 @@ collection: publications
 pub_type: "publication"
 permalink: /publication/2026-wine-pacing-equilibria
 excerpt: null
-date: 2026-12-01
+date: 2026-09-23
 accepted: true
 venue: 'The Conference on Web and Internet Economics (WINE, 2026)'
 arxivurl: 'https://arxiv.org/abs/2609.27285'
